@@ -21,8 +21,7 @@
     I'm obsessed with One Piece, Lord of the Rings and Harry Potter. I love cup noodles,
     Lana del Rey and RPDR.
     <br/>
-    There really isn't much to see here, my github is dying because I only
-    use GitLab for work. Really glad you came tho! :smiling_face_with_three_hearts::smiling_face_with_three_hearts::smiling_face_with_three_hearts:
+    Currently I'm using GitLab for work. Really glad you came tho! :smiling_face_with_three_hearts::smiling_face_with_three_hearts::smiling_face_with_three_hearts:
   </p>
   </div>
   <div align="center">
@@ -49,16 +48,16 @@
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>Pick Me</h3>
-        <p>A hobby web app game where users pick their favorite anime between two choices, built as a project to practice and improve my DSA skills</p>
-        <a href="https://github.com/quokequack/PickMe">Repo</a>
+        <h3>Lamarr</h3>
+        <p>Lamarr is a studies roadmap generator</p>
+        <a href="https://github.com/quokequack/Lamarr-html">Repo</a>
       </div>
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>Lamarr</h3>
-        <p>Lamarr is a studies roadmap generator</p>
-        <a href="https://github.com/quokequack/Lamarr-html">Repo</a>
+        <h3>Pick Me</h3>
+        <p>A hobby web app game where users pick their favorite anime between two choices, built as a project to practice and improve my DSA skills</p>
+        <a href="https://github.com/quokequack/PickMe">Repo</a>
       </div>
     </td>
   </tr>
