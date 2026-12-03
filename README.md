@@ -4,8 +4,12 @@
 <br>
 <div>
   <div align="center">
-    <img align='center' src='https://user-images.githubusercontent.com/88796071/225752409-1d2e13c8-3119-4e57-b8b9-73efe5b09928.gif'
-    />
+    <img align='center' src='https://user-images.githubusercontent.com/88796071/225752409-1d2e13c8-3119-4e57-b8b9-73efe5b09928.gif'/>
+  </div>
+  <br/>
+  <div align="center">
+     <p>★ My super pretty portfolio: ★</p>
+    <img align="center" src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" />
   </div>
   <hr>
   <img align="right" src='metrics.plugin.fortune.svg' />
@@ -49,16 +53,25 @@
     <td width="50%" valign="top">
       <div align="center">
         <h3>Lamarr</h3>
-        <p>Lamarr is a studies roadmap generator</p>
-        <a href="https://github.com/quokequack/Lamarr-html">Repo</a>
+        <p>Lamarr generates roadmaps so you don't have to. Made with node.js and vue.js, using OpenAI API. </p>
+        <a href="https://github.com/quokequack/Lamarr">Repo</a>
       </div>
     </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>Faxininha</h3>
+        <p>Faxininha generates dirty code so you can test your cleaning skills. Made to study SOLID, Clean Code and Refactoring.</p>
+        <a href="https://github.com/quokequack/Faxininha">Repo</a>
+      </div>
+  </tr>
+    <tr>
     <td width="50%" valign="top">
       <div align="center">
         <h3>Pick Me</h3>
         <p>A hobby web app game where users pick their favorite anime between two choices, built as a project to practice and improve my DSA skills</p>
         <a href="https://github.com/quokequack/PickMe">Repo</a>
       </div>
+    </td>
     </td>
   </tr>
 </table>
