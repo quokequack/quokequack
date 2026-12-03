@@ -8,8 +8,7 @@
   </div>
   <br/>
   <div align="center">
-     <p>★ My super pretty portfolio: ★</p>
-    <img align="center" src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" />
+     <a href="https://porfolio90s.vercel.app/">★ My super pretty portfolio ★</a>
   </div>
   <hr>
   <img align="right" src='metrics.plugin.fortune.svg' />
